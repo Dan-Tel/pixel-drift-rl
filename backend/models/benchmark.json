@@ -1,0 +1,104 @@
+{
+  "scenarios": 90,
+  "seedStart": 100,
+  "maxSeconds": 64,
+  "collisionPenaltySeconds": 3,
+  "results": [
+    {
+      "model": "random",
+      "checkpoint": null,
+      "completion": 0.0,
+      "meanTime": 64.0,
+      "adjustedTime": 74.47,
+      "finishedMeanTime": null,
+      "collisions": 3.49,
+      "offroadSeconds": 48.91,
+      "reward": -604.6,
+      "progress": 7.18
+    },
+    {
+      "model": "greedy",
+      "checkpoint": null,
+      "completion": 100.0,
+      "meanTime": 37.88,
+      "adjustedTime": 69.48,
+      "finishedMeanTime": 37.88,
+      "collisions": 10.53,
+      "offroadSeconds": 13.42,
+      "reward": 91.96,
+      "progress": 100.0
+    },
+    {
+      "model": "heuristic",
+      "checkpoint": null,
+      "completion": 100.0,
+      "meanTime": 38.51,
+      "adjustedTime": 38.51,
+      "finishedMeanTime": 38.51,
+      "collisions": 0.0,
+      "offroadSeconds": 0.0,
+      "reward": 315.31,
+      "progress": 100.0
+    },
+    {
+      "model": "predictive",
+      "checkpoint": null,
+      "completion": 96.67,
+      "meanTime": 40.9,
+      "adjustedTime": 42.76,
+      "finishedMeanTime": 40.1,
+      "collisions": 0.62,
+      "offroadSeconds": 3.05,
+      "reward": 270.68,
+      "progress": 99.75
+    },
+    {
+      "model": "sarsa",
+      "checkpoint": "legacy",
+      "completion": 100.0,
+      "meanTime": 37.92,
+      "adjustedTime": 37.99,
+      "finishedMeanTime": 37.92,
+      "collisions": 0.02,
+      "offroadSeconds": 0.05,
+      "reward": 314.84,
+      "progress": 100.0
+    },
+    {
+      "model": "qlearning",
+      "checkpoint": "seed42_ep250000_266932096f504a898e74b1a60a65872b",
+      "completion": 100.0,
+      "meanTime": 42.37,
+      "adjustedTime": 42.77,
+      "finishedMeanTime": 42.37,
+      "collisions": 0.13,
+      "offroadSeconds": 0.36,
+      "reward": 301.64,
+      "progress": 100.0
+    },
+    {
+      "model": "dqn",
+      "checkpoint": "legacy",
+      "completion": 100.0,
+      "meanTime": 27.43,
+      "adjustedTime": 27.5,
+      "finishedMeanTime": 27.43,
+      "collisions": 0.02,
+      "offroadSeconds": 0.52,
+      "reward": 329.38,
+      "progress": 100.0
+    },
+    {
+      "model": "ppo",
+      "checkpoint": "legacy",
+      "completion": 100.0,
+      "meanTime": 27.63,
+      "adjustedTime": 27.7,
+      "finishedMeanTime": 27.63,
+      "collisions": 0.02,
+      "offroadSeconds": 0.3,
+      "reward": 330.89,
+      "progress": 100.0
+    }
+  ]
+}

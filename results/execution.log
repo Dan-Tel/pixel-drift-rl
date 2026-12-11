@@ -1,0 +1,13 @@
+Train dqn seed=44 episodes=10000
+Train dqn seed=42 episodes=10000
+Train dqn seed=43 episodes=10000
+Done dqn seed=42: adjusted=29.71s
+Train ppo seed=42 episodes=10000
+Done dqn seed=43: adjusted=30.64s
+Train ppo seed=43 episodes=10000
+Done dqn seed=44: adjusted=27.07s
+Train ppo seed=44 episodes=10000
+Done ppo seed=43: adjusted=37.96s
+Done ppo seed=44: adjusted=37.90s
+Done ppo seed=42: adjusted=33.81s
+Complete: 12 independent training runs, 1800 evaluation rows.

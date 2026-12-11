@@ -1,0 +1,67 @@
+{
+  "models": [
+    "sarsa",
+    "qlearning",
+    "dqn",
+    "ppo"
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "episodes": 10000,
+  "scenarios": 90,
+  "test_start": 10000,
+  "train_track_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "surfaces": {
+    "dry": 1.0,
+    "wet": 0.72,
+    "ice": 0.48
+  },
+  "dt": 0.16,
+  "max_steps": 400,
+  "collision_penalty_s": 3,
+  "evaluation_start_rng_seed": 726,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "numba": "0.65.1",
+  "source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "api.py": "f1b59bf921f9dd94cc55ece67e758abac14da394963902209ab905a768c5e3d1",
+    "deep_learning.py": "bed3500d01245ef059a424584274518629f116b95efb6793344fafa0f5dc5715",
+    "learning.py": "ff4667e4250b46d5d14ad5ce600f7783a2baee6bb827bfb5323673968f3e3a82",
+    "neural.py": "fb26bc0fd176c6a2fce4ae557ea02c562a5842b5a0418226b99ecca1fe176a78",
+    "physics.py": "d10c292df69b5a2033660217c14d333c2fa42d260cd504a59fe6fbcc93269dd1",
+    "race.py": "7f89bcec999b1ef9c619afb81530aa7a866e59d86fc3595f54b342d5a9da22a1",
+    "registry.py": "78caeb42523ee1ce594bc780d7527a5da869bf6ae6d774a72a8c6306518f0879",
+    "track.py": "185a72bb3d23db8909cd311a1506f4db6e95badc2796db1e2598d669ef26f964",
+    "track_old.py": "8f93e47817ef5a1f992ea73aa939eb1da4b2db14da65127380e778d9a328bc35",
+    "train.py": "bf85a1dd154715f08b3de5cddc854287f4c0e9a59b51282df76d3d028d717b42"
+  }
+}
